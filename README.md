@@ -39,8 +39,8 @@ The project focuses on:
 |---|---|---|
 | 01 | Virtual Infrastructure Setup | Completed |
 | 02 | Active Directory & User Management | Completed |
-| 03 | IT Service Desk & Ticket Management | Planned |
-| 04 | Windows Desktop Support | Planned |
+| 03 | IT Service Desk & Ticket Management | Completed |
+| 04 | Windows Desktop Support | Completed |
 | 05 | Network Troubleshooting | Planned |
 | 06 | Endpoint Security | Planned |
 | 07 | Practical Support Ticket Scenarios | Planned |

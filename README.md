@@ -38,7 +38,7 @@ The project focuses on:
 | Phase | Area | Status |
 |---|---|---|
 | 01 | Virtual Infrastructure Setup | Completed |
-| 02 | Active Directory & User Management | Planned |
+| 02 | Active Directory & User Management | Completed |
 | 03 | IT Service Desk & Ticket Management | Planned |
 | 04 | Windows Desktop Support | Planned |
 | 05 | Network Troubleshooting | Planned |

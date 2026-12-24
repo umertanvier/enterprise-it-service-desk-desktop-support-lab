@@ -1,0 +1,57 @@
+# Case Study 003: Active Directory User Account Management
+
+## Organization
+Northstar Professional Services Inc.
+
+## Incident Summary
+This case study demonstrates user account administration and access management in a simulated Windows Server Active Directory environment.
+
+## Environment
+- Domain Controller: Northstar-DC01
+- Domain: northstar.local
+- NetBIOS Domain: NORTHSTAR
+- Client: Northstar-Client01
+- Operating System: Windows Server 2025
+- Client Operating System: Windows 11 Pro
+
+## Tasks Performed
+
+### Organizational Unit Management
+- Created department-based Organizational Units.
+- Organized users according to business departments.
+- Maintained a structured Active Directory hierarchy.
+
+### User Account Management
+- Created domain user accounts.
+- Configured user account properties.
+- Managed account status and sign-in access.
+
+### Group Management
+- Created security groups.
+- Assigned users to appropriate groups.
+- Applied group-based access management.
+
+### Account Security
+- Configured password policy.
+- Configured account lockout policy.
+- Reviewed account security settings.
+
+## Tools Used
+- Active Directory Users and Computers
+- Group Policy Management
+- Windows Server 2025
+- Windows PowerShell
+
+## Outcome
+Established and documented a structured Active Directory environment with department-based user organization, group management, and account security policies.
+
+## Skills Demonstrated
+- Active Directory Administration
+- User Account Management
+- Organizational Unit Management
+- Security Group Administration
+- Group Policy
+- Identity and Access Management
+
+## Project Environment
+This case study is based on practical activities completed in the simulated Northstar IT Support Lab.
